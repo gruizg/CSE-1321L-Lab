@@ -1,3 +1,6 @@
+# Geshlee Ruiz
+# 1321L Lab 6
+# Fall 2025
 print("Multiplication and Exponent Calculator")
 
 while True:
